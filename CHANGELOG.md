@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/cosmicspork/hearth-and-hollow/compare/v0.3.2...v0.3.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **mods:** weekly mod updates ([#38](https://github.com/cosmicspork/hearth-and-hollow/issues/38)) ([bbc62f8](https://github.com/cosmicspork/hearth-and-hollow/commit/bbc62f877861e26571d8e2ed177938ab001e487c))
+
 ## [0.3.2](https://github.com/cosmicspork/hearth-and-hollow/compare/v0.3.1...v0.3.2) (2026-11-24)
 
 
