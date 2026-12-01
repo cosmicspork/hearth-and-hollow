@@ -1112,7 +1112,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "8fb2c25b6b4c191760e38387033cef375dcb7cbd643058a9cddccc96e49421fb"
+hash = "6d87dd5fc4ef39953e7cf437a0ae0ddc929bd9cb98dd81fd97ed82ed9924a6c3"
 metafile = true
 
 [[files]]
@@ -1332,7 +1332,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
+hash = "266b2697108be0079af340133ffb1e06a2064f72931dfec4d4ce085eaa986b08"
 metafile = true
 
 [[files]]
@@ -1367,7 +1367,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "553c7e590281e3fa5621f54ae34b8bbfa755baab952bc82ec178599bd346aeb3"
+hash = "ff2e6f93572fef4085df0a056fe1184305d59607f0c23fe68e1861a9e1b73e7e"
 metafile = true
 
 [[files]]
@@ -1407,7 +1407,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "982c4bedb0295d598d57cf92cf39abe81562c0f2142f5bc1f90a7e61bff71bb5"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
@@ -1657,7 +1657,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "04fea0f3f55873a7488c64d617762f430744354908e7f385f385d4fa75b535bb"
+hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
 metafile = true
 
 [[files]]
@@ -1787,7 +1787,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "75c8544ee70cd8b0549e429a0c08bd5c1c20f97fc6bb15d30fdd98677a657cef"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
 
 [[files]]
@@ -2002,7 +2002,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "1fae139080953d4ac5c894d72b7a8b205cd998dd347963c8ca295762995b32b8"
+hash = "fa50fe257fcd338c12dcfbc5bb145922dbad83b33677c4bb2cda9e4678f55008"
 metafile = true
 
 [[files]]
@@ -2097,7 +2097,7 @@ metafile = true
 
 [[files]]
 file = "mods/oritech.pw.toml"
-hash = "9cf37ed80c80ec520ed5170d2aeea20eec6e2a1d45a5ea34b136555d6e94fc41"
+hash = "3a31ee3d66c53c3c7de39e4338f647642e66fa6eb1223deaa511c0c421737951"
 metafile = true
 
 [[files]]
@@ -2232,12 +2232,12 @@ metafile = true
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "a219f7f5b5c2b8615fc7b94d8b0075a0e5c37a6d79fa10eff72effa215c49fc8"
+hash = "172fe59575e57fff2ffaf461532c74b6bb7b7ce499adefd72b4f4038cc6ac555"
 metafile = true
 
 [[files]]
 file = "mods/reliquified-artifacts.pw.toml"
-hash = "f5632c144898b229e06271e32bc7393f506c1e743fd84cd4300a1045e9cbc421"
+hash = "27e03e10eca04d8cf82a0e873aafcf38fa1f623b1491be5b8a4111016fe03b8a"
 metafile = true
 
 [[files]]
@@ -2272,7 +2272,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "6741d44ca22aa760867e35817cd95df5c551032c7bac44387e49dedbf8e09e5d"
+hash = "7fa7417380816418dcf34d8e953236ea1ab059dd326d234b14b441686957df6a"
 metafile = true
 
 [[files]]
@@ -2282,7 +2282,7 @@ metafile = true
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
-hash = "29f523ecd3d71741f54ec5b2671d1c69840cfac79af453beb2c4222df9278019"
+hash = "8f6cfad3e81dd742e0e8a633f3d272c414c422be16f03dc8edea8e210b962d68"
 metafile = true
 
 [[files]]
@@ -2327,12 +2327,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "b9d2d9c361ac465b572b7f010fc4ef1f91ef168fbc8d2591317e951aa569ee29"
+hash = "bae76798effb79b0762d182789430ec9ad7a1ea9701e71510e919cdb3bcf15f2"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "3fc6fd4a464740bd6cfe89571517cfda837dbad69f0218ef1159b527b1be45d6"
+hash = "edf64836e3ce63b748f04fd236f8f6af99aa03c3c87d14bfb1dfd53656789aad"
 metafile = true
 
 [[files]]
@@ -2342,17 +2342,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "6e4c5fb1ca897711ace004954446cabae0a1b84d228202d46092e5b6f59a3315"
+hash = "cf7a1bb528489487000e6c4af0cbd53aceea6435dbdfae2bc6521f7832ba789a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-in-motion.pw.toml"
-hash = "24ad944db12175cc5e8be8e9cb91ade394116a07c8ba6fe6cc185ee82a7a6881"
+hash = "fae7324a0599da7cb6bbe866a726e69086ee328957b9efc5519e0114eed715a1"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "91987e941f5545bc14854e8f44d8cff78486a272ca5822275a5424b23d14f679"
+hash = "ee22b07da1f1e16d2d4a5e3f49c6e979f9fb3612d802870c2a879578007c87e2"
 metafile = true
 
 [[files]]
@@ -2442,7 +2442,7 @@ metafile = true
 
 [[files]]
 file = "mods/utilitarian.pw.toml"
-hash = "273085ae95f4c7f12c96b54a25c385220b88172a1ccf85ae95c5765b049c06bc"
+hash = "ac557c41c6b412524fb265e5a08f2349c9146e5e84353584bbfe1dc7a8970c21"
 metafile = true
 
 [[files]]
